@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Professional English Coach</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="chat-app">
+    <header>
+      <h1>Professional English Coach</h1>
+      <p>Practice conversations, grammar, and workplace vocabulary.</p>
+    </header>
+
+    <section id="messages" class="messages" aria-live="polite">
+      <div class="message bot">
+        Hello! I can help you practice meetings, interviews, emails, and
+        professional conversations. What would you like to practice?
+      </div>
+    </section>
+
+    <form id="chat-form">
+      <input
+        id="chat-input"
+        type="text"
+        placeholder="Type a message..."
+        autocomplete="off"
+        required
+      />
+      <button type="submit">Send</button>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
